@@ -1,0 +1,173 @@
+/* PALETA: rosa empolvado #D9B8C2 · marfil #F5F1ED · carbón #343238 · lavanda (resaltes) */
+      :root {
+        --bg: #f5f1ed;
+        --fg: #343238;
+        --rosa: #d9b8c2;
+        --lav: #e9e1e9;
+        --lav2: #bba7cc;
+        --lavt: #6b577c;
+        --card: #ffffff;
+        --line: rgba(52, 50, 56, 0.14);
+        --head: "League Spartan", "Helvetica Neue", Arial, sans-serif;
+        --sans: "Roboto", "Helvetica Neue", Arial, sans-serif;
+        --logo: "Hind Jalandhar", "League Spartan", sans-serif;
+        color-scheme: light;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 76px;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font: 400 1rem/1.65 var(--sans);
+      }
+      :focus-visible {
+        outline: 2px solid var(--lavt);
+        outline-offset: 2px;
+      }
+      .w {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 22px;
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--head);
+        font-weight: 700;
+        color: var(--fg);
+        margin: 0;
+        line-height: 1.05;
+        letter-spacing: -0.01em;
+      }
+      h2 {
+        font-size: clamp(2rem, 5vw, 3.1rem);
+      }
+      h3 {
+        font-size: 1.3rem;
+      }
+      p {
+        margin: 0 0 1em;
+        max-width: 62ch;
+      }
+      a {
+        color: var(--fg);
+      }
+      small {
+        font-size: 0.82rem;
+        opacity: 0.85;
+      }
+      section {
+        padding: clamp(52px, 8vw, 96px) 0;
+      }
+      .alt {
+        background: var(--lav);
+      }
+      .kick {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font: 600 0.78rem var(--head);
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--lavt);
+        margin: 0 0 12px;
+      }
+      .kick::before {
+        content: "";
+        width: 28px;
+        height: 2px;
+        background: var(--lavt);
+      }
+      .lead {
+        margin-top: 14px;
+        font-size: 1.05rem;
+      }
+
+      /* Logo (texto): JESI ESTUDIO. */
+      .lg {
+        font: 700 1.55rem/1 var(--logo);
+        letter-spacing: 0.03em;
+        color: var(--fg);
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .lg i {
+        font-style: normal;
+        color: var(--rosa);
+      }
+
+      /* Botones */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        background: var(--fg);
+        color: var(--bg);
+        padding: 11px 22px;
+        border-radius: 999px;
+        text-decoration: none;
+        font: 500 0.95rem var(--sans);
+        border: 1.5px solid var(--fg);
+        cursor: pointer;
+        transition:
+          transform 0.15s,
+          background 0.15s,
+          color 0.15s,
+          border-color 0.15s;
+      }
+      .btn:hover {
+        background: var(--rosa);
+        border-color: var(--rosa);
+        color: var(--fg);
+        transform: translateY(-2px);
+      }
+      .btn.o {
+        background: none;
+        color: var(--fg);
+      }
+      .btn.o:hover {
+        background: var(--lav);
+        border-color: var(--fg);
+      }
+      .btn.sm {
+        padding: 7px 14px;
+        font-size: 0.85rem;
+      }
+      .btn:disabled {
+        opacity: 0.4;
+        transform: none;
+        pointer-events: none;
+      }
+
+
+      #mant {
+        display: none;
+        min-height: 100vh;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 18px;
+        padding: 32px 24px;
+      }
+      #mant .lg {
+        font-size: 2.4rem;
+      }
+      #mant p {
+        margin: 0 auto;
+      }
+      .mant #mant {
+        display: flex;
+      }
+      .mant body > *:not(#mant) {
+        display: none !important;
+      }
