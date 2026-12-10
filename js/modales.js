@@ -4,15 +4,16 @@ import { cart, paint, cartOpen } from "./carrito.js";
 
 function detalle(p) {
   const el = document.createElement("article");
+  const nombre = esc(p.n);
   el.className = "card";
   el.innerHTML = `
     <div class="cw">
-      <div class="car">${(p.im || [ph(0, p.n)]).map((s, i) => `<img src="${s}" alt="${p.n}, foto ${i + 1}" data-n="${p.n}" onerror="noFoto(this)" loading="lazy">`).join("")}</div>
+      <div class="car">${(p.im || [ph(0, p.n)]).map((s, i) => `<img src="${s}" alt="${nombre}, foto ${i + 1}" data-n="${nombre}" onerror="noFoto(this)" loading="lazy">`).join("")}</div>
       <button class="pv" type="button" aria-label="Foto anterior">‹</button>
       <button class="nx" type="button" aria-label="Foto siguiente">›</button>
     </div>
     <div class="b cfg">
-      <h3>${p.n}</h3>
+      <h3>${nombre}</h3>
       <p style="font-size:1.05rem">${p.d}</p>
 <div style="background:var(--lav); border-radius:14px; padding:16px; margin: 16px 0 auto;">
         <b>Prendas listas para entregar</b>

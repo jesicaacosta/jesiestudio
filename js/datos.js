@@ -150,6 +150,13 @@ export const P = [
     d: "Tazas de cerámica personalizadas. Pueden ir con fotos, ilustraciones, textos o el logo de tu emprendimiento.",
     im: ["img/tazas/2.jpg", "img/tazas/1.jpg", "img/tazas/3.jpg"],
   },
+  {
+    n: 'Buzo "Malvinas"',
+    tipo: "indumentaria",
+    d: "Buzo canguro con estampa de Malvinas. Friza rustica y diseño exclusivo. Ideal para los que quieren llevar la historia en el pecho.",
+    im: ["img/stock/malvinas.jpg"],
+    stock: true,
+  },
 ];
 
 export const FLOW = [

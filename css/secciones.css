@@ -428,7 +428,7 @@
         top: 14px;
         left: -6px;
         z-index: 2;
-        background: var(--lav2);
+        background: var(--badge);
         color: var(--fg);
         font: 600 0.85rem/1 var(--head);
         padding: 9px 16px 9px 14px;

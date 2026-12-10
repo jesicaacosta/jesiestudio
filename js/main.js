@@ -38,16 +38,18 @@ document.addEventListener(
 // 10c) TARJETA SIMPLE (sin precio)
 function card(p) {
   const el = document.createElement("article");
-  el.className = "card rv";
+  const nombre = esc(p.n);
+  el.className = `card rv${p.stock ? " stock" : ""}`;
   el.innerHTML = `
     <div class="cw">
-      <div class="car">${(p.im || [ph(0, p.n)]).map((s, i) => `<img src="${s}" alt="${p.n}, foto ${i + 1}" data-n="${p.n}" onerror="noFoto(this)" loading="lazy">`).join("")}</div>
+      <div class="car">${(p.im || [ph(0, p.n)]).map((s, i) => `<img src="${s}" alt="${nombre}, foto ${i + 1}" data-n="${nombre}" onerror="noFoto(this)" loading="lazy">`).join("")}</div>
+      ${p.stock ? '<span class="badge">Listo para retirar</span>' : ""}
       <button class="pv" type="button" aria-label="Foto anterior">‹</button>
       <button class="nx" type="button" aria-label="Foto siguiente">›</button>
       ${heart(p)}
     </div>
     <div class="b">
-      <h3><button class="tit" type="button">${p.n}</button></h3>
+      <h3><button class="tit" type="button">${nombre}</button></h3>
       <p>${p.d}</p>
       <button type="button" class="btn add" style="margin-top:auto;">Consultar</button>
     </div>`;

@@ -7,6 +7,7 @@
         --lav2: #bba7cc;
         --lavt: #6b577c;
         --card: #ffffff;
+        --badge: #fd3481;
         --line: rgba(52, 50, 56, 0.14);
         --head: "League Spartan", "Helvetica Neue", Arial, sans-serif;
         --sans: "Roboto", "Helvetica Neue", Arial, sans-serif;
@@ -59,6 +60,9 @@
       }
       a {
         color: var(--fg);
+      }
+      .atencion {
+        color: var(--rosa);
       }
       small {
         font-size: 0.82rem;
